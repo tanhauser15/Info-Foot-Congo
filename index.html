@@ -1,0 +1,1738 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+<body class="bg-gray-300">
+    <main class=" h-screen p-2.5">
+        <!-- Ligne principale qui contien les deux colone principal - menu de goche et la zonne de contenu-->
+        <section class=" h-full grid grid-cols-5 bg-gray-200  border border-gray-400 rounded-md">
+            
+            <!-- menu latéral -->
+            <div class="flex flex-col p-4 bg-emerald-100 rounded-l-md ">
+
+                <!-- Logo -->
+                <h1 class=" text-3xl text-emerald-700 font-bold mb-5">Info Foot Congo</h1>
+
+                <!-- Menu de navigation gauche -->
+                <div class=" mb-5 mt-5 ">
+                    <h2 class="text-gray-500">Navigation</h2>
+                    <!-- Grille des menus -->
+                    <div class="mt-4 grid grid-rows-5 gap-1">
+                        <!-- Menu calendrier -->
+                        <div>
+                            <a href="https://tailwindcss.com/" class="flex gap-2 items-center p-2.5 font-medium text-base hover:bg-emerald-700 hover:text-amber-50 rounded-md hover:cursor-pointer">
+                                <img src="src/assets/images/icons8-settings-50.svg" class="w-6" alt="">
+                                <p>Calendriers</p>
+                            </a>
+                        </div>
+                        <!-- Menu Compétition -->
+                        <div>
+                            <a class="flex gap-2 items-center p-2.5 font-medium text-base hover:bg-emerald-700 hover:text-amber-50 rounded-md hover:cursor-pointer">
+                                <img src="src/assets/images/icons8-settings-50.svg" class="w-6" alt="">
+                                <p>Competitions</p>
+                            </a>
+                        </div>
+                        <!-- Menu Informations blog pour tout information sur les équipe, joueur et la fédération -->
+                        <div>
+                            <a class="flex gap-2 items-center p-2.5 font-medium text-base hover:bg-emerald-700 hover:text-amber-50 rounded-md hover:cursor-pointer">
+                                <img src="src/assets/images/icons8-settings-50.svg" class="w-6" alt="">
+                                <p>Informations</p>
+                            </a>
+                        </div>
+                        <!-- Menu Information sur les joueurs (Carde: Nom complet, taille, age, nationalité, équipe) -->
+                        <div>
+                            <a class="flex gap-2 items-center p-2.5 font-medium text-base hover:bg-emerald-700 hover:text-amber-50 rounded-md hover:cursor-pointer">
+                                <img src="src/assets/images/icons8-settings-50.svg" class="w-6" alt="">
+                                <p>Joueurs</p>
+                            </a>
+                        </div>
+                        <!-- Menu Information sur les équipes (Carde: Nom complet, taille, age, nationalité, équipe) -->
+                        <div>
+                            <a class="flex gap-2 items-center p-2.5 font-medium text-base hover:bg-emerald-700 hover:text-amber-50 rounded-md hover:cursor-pointer">
+                                <img src="src/assets/images/icons8-settings-50.svg" class="w-6" alt="">
+                                <p>Equipes</p>
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <!-- Menu de navigation sur les information du site -->
+                <div class=" mb-5 mt-5 grow">
+                    <h2 class="text-gray-500">+Info Foot Congo</h2>
+                    <!-- Grille des menus -->
+                    <div class="mt-4 grid grid-rows-5 gap-1">
+                        <!-- Menu À propos -->
+                        <div>
+                            <a class="flex gap-2 items-center p-2.5 text-base  hover:text-emerald-700 rounded-md hover:cursor-pointer">
+                                <div class="p-2.5 bg-white rounded-md text-gray-500 border-gray-300 border">A</div>
+                                <p class="font-medium">À propos</p>
+                            </a>
+                        </div>
+                        <!-- Menu À propos -->
+                        <div>
+                            <a class="flex gap-2 items-center text-base p-2.5 hover:text-emerald-700  rounded-md hover:cursor-pointer">
+                                <div class="p-2.5 bg-white  rounded-md text-gray-500 border-gray-300 border">N</div>
+                                <p class="font-medium">Notre équipe</p>
+                            </a>
+                        </div>
+                        <!-- Menu À propos -->
+                        <div>
+                            <a class="flex gap-2 items-center text-base p-2.5 hover:text-emerald-700 rounded-md hover:cursor-pointer">
+                                <div class="p-2.5 bg-white rounded-md text-gray-500 border-gray-300 border">D</div>
+                                <p class="font-medium">Déploiement</p>
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <!-- Profil utilisateur -->
+                <div class="bg-emerald-200 rounded-md mt-5 hover:bg-emerald-700">
+                     <a class="flex gap-2 items-center p-2.5 hover:text-white  rounded-md hover:cursor-pointer">
+                                <div class="p-2.5 bg-white text-sm rounded-md text-gray-500 border-gray-300 border">
+                                    J
+                                </div>
+                                <p class="font-medium text-lg">Josias Kessalé</p>
+                    </a>
+                </div>
+            </div>
+
+
+            <!-- Zonne de contenu -->
+            <div class="col-span-4  border-l border-gray-300 flex flex-col h-full ">
+                
+                <!-- Navigation de la zonne de contenu -->
+                <div class="bg-white border-b border-gray-300 p-4 rounded-tr-md flex justify-between h-[9vh] ">
+
+                    <!-- Selection de compétition -->
+                    <select name="comptetion" id="comptetion" class="p-2.5 border border-gray-300 rounded-md">
+                        <option value="defaut">--- Selectionnez la compétition ---</option>
+                        <option value="ligue1cg">Ligue 1 Congoglaise</option>
+                        <option value="ligue2cg">Ligue 2 Congoglaise</option>
+                        <option value="ligue2cg">Ligue 2 Congoglaise</option>
+                        <option value="ligue">Coupe du Congo</option>
+                        <option value="ligue">Ligue des champions</option>
+                    </select>
+
+                    <div class="flex gap-2">
+                        <a class="flex gap-2 items-center text-base py-2.5 px-5 bg-emerald-700 text-white rounded-md hover:cursor-pointer">
+                            Aperçu
+                        </a>
+                        <a class="flex gap-2 items-center text-base py-2.5 px-5 bg-emerald-700 text-white rounded-md hover:cursor-pointer">
+                            Matchs
+                        </a>
+                        <a class="flex gap-2 items-center text-base py-2.5 px-5 bg-emerald-700 text-white rounded-md hover:cursor-pointer">
+                            Classement
+                        </a>
+                        <a class="flex gap-2 items-center text-base py-2.5 px-5 bg-emerald-700 text-white rounded-md hover:cursor-pointer">
+                            Stats
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Information de la zonne de contenu divisé en deux -->
+                <div class="grid grid-cols-3  gap-1 h-[88vh]">
+
+                    <!-- Zonne de contenu gauche -->
+                    <div class="col-span-2 bg-white p-4  overflow-y-scroll ">
+                        
+                        <!-- <h2 class="text-gray-500">Classement ligue1</h2> -->
+                        <h2 class="text-emerald-700 font-medium text-xl mb-4">Classements par ligue</h2>
+                        <!-- Affichange des classements -->
+                        <div class=" grid grid-cols-1  gap-5">
+                            
+                            
+                            <!-- Classement ligue 1 -->
+                            <div>
+                                <h3 class="text-gray-500">Classement ligue1</h3>
+                            <!-- Organisation du nombre de ligne par classements -->
+                            <div class="grid grid-rows-4">
+                                <!-- Ligne divisée en 12 colones -->
+                                <div class="grid grid-cols-12 ">
+                                    <div class="col-span-6">club</div>
+                                    <div>MJ</div>
+                                    <div>G</div>
+                                    <div>N</div>
+                                    <div>P</div>
+                                    <div>DB</div>
+                                    <div>pts</div>
+                                </div>
+                                <!-- Première ligne du classments -->
+                                <div class="grid grid-cols-12 border-t border-gray-300 ">
+                                    <div>1</div>
+                                    <div class="col-span-5 text-sm flex items-center gap-2">
+                                        <img src="src/assets/images/real Madrid image.png" alt="real madrid" class="w-4">
+                                        <p>Real Madrid</p>
+                                    </div>
+                                    <div>9</div>
+                                    <div>8</div>
+                                    <div>0</div>
+                                    <div>1</div>
+                                    <div>11</div>
+                                    <div>24</div>
+                                </div>
+                                <!-- Deuxième ligne du classments -->
+                                <div class="grid grid-cols-12 border-t border-gray-300 ">
+                                    <div>2</div>
+                                    <div class="col-span-5 text-sm flex items-center gap-2">
+                                        <img src="src/assets/images/FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence.png" alt="fc Barcelone" class="w-4">
+                                        <p>FC Barcelone</p>
+                                    </div>
+                                    <div>9</div>
+                                    <div>7</div>
+                                    <div>1</div>
+                                    <div>1</div>
+                                    <div>14</div>
+                                    <div>22</div>
+                                </div>
+                                <!-- Troisième ligne du classments -->
+                                <div class="grid grid-cols-12 border-t border-gray-300 ">
+                                    <div>2</div>
+                                    <div class="col-span-5 text-sm flex items-center gap-2">
+                                        <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                        <p>Atletico Madrid</p>
+                                    </div>
+                                    <div>9</div>
+                                    <div>4</div>
+                                    <div>4</div>
+                                    <div>1</div>
+                                    <div>6</div>
+                                    <div>16</div>
+                                </div>
+                            </div>
+                            </div>
+                            
+                            
+                            <!-- Classement ligue 2 -->
+                            <div >
+                                <h3 class="text-gray-500">Classement ligue 2</h3>
+                            <!-- Organisation du nombre de ligne par classements -->
+                            <div class="grid grid-rows-4">
+                                <!-- Ligne divisée en 12 colones -->
+                                <div class="grid grid-cols-12 ">
+                                    <div class="col-span-6">club</div>
+                                    <div>MJ</div>
+                                    <div>G</div>
+                                    <div>N</div>
+                                    <div>P</div>
+                                    <div>DB</div>
+                                    <div>pts</div>
+                                </div>
+                                <!-- Première ligne du classments -->
+                                <div class="grid grid-cols-12 border-t border-gray-300 ">
+                                    <div>1</div>
+                                    <div class="col-span-5 text-sm flex items-center gap-2">
+                                        <img src="src/assets/images/real Madrid image.png" alt="real madrid" class="w-4">
+                                        <p>Real Madrid</p>
+                                    </div>
+                                    <div>9</div>
+                                    <div>8</div>
+                                    <div>0</div>
+                                    <div>1</div>
+                                    <div>11</div>
+                                    <div>24</div>
+                                </div>
+                                <!-- Deuxième ligne du classments -->
+                                <div class="grid grid-cols-12 border-t border-gray-300 ">
+                                    <div>2</div>
+                                    <div class="col-span-5 text-sm flex items-center gap-2">
+                                        <img src="src/assets/images/FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence.png" alt="fc Barcelone" class="w-4">
+                                        <p>FC Barcelone</p>
+                                    </div>
+                                    <div>9</div>
+                                    <div>7</div>
+                                    <div>1</div>
+                                    <div>1</div>
+                                    <div>14</div>
+                                    <div>22</div>
+                                </div>
+                                <!-- Troisième ligne du classments -->
+                                <div class="grid grid-cols-12 border-t border-gray-300 ">
+                                    <div>2</div>
+                                    <div class="col-span-5 text-sm flex items-center gap-2">
+                                        <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                        <p>Atletico Madrid</p>
+                                    </div>
+                                    <div>9</div>
+                                    <div>4</div>
+                                    <div>4</div>
+                                    <div>1</div>
+                                    <div>6</div>
+                                    <div>16</div>
+                                </div>
+                            </div>
+                            </div>
+
+
+                            <!-- Classement ligue 3 -->
+                            <div>
+                                <h3 class="text-gray-500">Classement ligue 3</h3>
+                            <!-- Organisation du nombre de ligne par classements -->
+                            <div class="grid grid-rows-4">
+                                <!-- Ligne divisée en 12 colones -->
+                                <div class="grid grid-cols-12 ">
+                                    <div class="col-span-6">club</div>
+                                    <div>MJ</div>
+                                    <div>G</div>
+                                    <div>N</div>
+                                    <div>P</div>
+                                    <div>DB</div>
+                                    <div>pts</div>
+                                </div>
+                                <!-- Première ligne du classments -->
+                                <div class="grid grid-cols-12 border-t border-gray-300 ">
+                                    <div>1</div>
+                                    <div class="col-span-5 text-sm flex items-center gap-2">
+                                        <img src="src/assets/images/real Madrid image.png" alt="real madrid" class="w-4">
+                                        <p>Real Madrid</p>
+                                    </div>
+                                    <div>9</div>
+                                    <div>8</div>
+                                    <div>0</div>
+                                    <div>1</div>
+                                    <div>11</div>
+                                    <div>24</div>
+                                </div>
+                                <!-- Deuxième ligne du classments -->
+                                <div class="grid grid-cols-12 border-t border-gray-300 ">
+                                    <div>2</div>
+                                    <div class="col-span-5 text-sm flex items-center gap-2">
+                                        <img src="src/assets/images/FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence.png" alt="fc Barcelone" class="w-4">
+                                        <p>FC Barcelone</p>
+                                    </div>
+                                    <div>9</div>
+                                    <div>7</div>
+                                    <div>1</div>
+                                    <div>1</div>
+                                    <div>14</div>
+                                    <div>22</div>
+                                </div>
+                                <!-- Troisième ligne du classments -->
+                                <div class="grid grid-cols-12 border-t border-gray-300 ">
+                                    <div>2</div>
+                                    <div class="col-span-5 text-sm flex items-center gap-2">
+                                        <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                        <p>Atletico Madrid</p>
+                                    </div>
+                                    <div>9</div>
+                                    <div>4</div>
+                                    <div>4</div>
+                                    <div>1</div>
+                                    <div>6</div>
+                                    <div>16</div>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+
+                        <!-- Classement des buteurs par ligue -->
+                        <div class="mt-8 mb-4 ">
+                            <h2 class="text-emerald-700 font-medium text-xl mb-4">Classements des buteurs</h2>
+                            <div class="p-6 grid grid-cols-3 gap-2 rounded-md mt-2.5 bg-amber-100">
+                                <!-- Butteurs ligue 1 -->
+                                <div class="border-r border-gray-300 ">
+                                    <h2 class="text-gray-500">Buteurs ligue1</h2>
+                                    <div class="grid grid-cols-5">
+                                        <div>1</div>
+                                        <div class="col-span-3">Kylian Mbapé</div>
+                                        <div>15</div>
+                                    </div>
+                                    <div class="grid grid-cols-5">
+                                        <div>2</div>
+                                        <div class="col-span-3">Lamine Yamal</div>
+                                        <div>13</div>
+                                    </div>
+                                    <div class="grid grid-cols-5">
+                                        <div>2</div>
+                                        <div class="col-span-3">Vinicius Jr</div>
+                                        <div>12</div>
+                                    </div>
+                                </div>
+
+                                <!-- Buteurs Ligue 2 -->
+                                <div class="border-r border-gray-300 ">
+                                    <h2 class="text-gray-500">Buteurs ligue2</h2>
+                                    <div class="grid grid-cols-5">
+                                        <div>1</div>
+                                        <div class="col-span-3">Kylian Mbapé</div>
+                                        <div>15</div>
+                                    </div>
+                                    <div class="grid grid-cols-5">
+                                        <div>2</div>
+                                        <div class="col-span-3">Lamine Yamal</div>
+                                        <div>13</div>
+                                    </div>
+                                    <div class="grid grid-cols-5">
+                                        <div>2</div>
+                                        <div class="col-span-3">Vinicius Jr</div>
+                                        <div>12</div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h2 class="text-gray-500">Buteurs ligue3</h2>
+                                    <div class="grid grid-cols-5">
+                                        <div>1</div>
+                                        <div class="col-span-3">Kylian Mbapé</div>
+                                        <div>15</div>
+                                    </div>
+                                    <div class="grid grid-cols-5">
+                                        <div>2</div>
+                                        <div class="col-span-3">Lamine Yamal</div>
+                                        <div>13</div>
+                                    </div>
+                                    <div class="grid grid-cols-5">
+                                        <div>2</div>
+                                        <div class="col-span-3">Vinicius Jr</div>
+                                        <div>12</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Calendrier par ligue -->
+                        <div class="mt-4 mb-4 ">
+                            <h2 class="text-emerald-700 font-medium text-xl mb-4">Calendrier par ligue</h2>
+                            <!-- Calendrier ligue 1 -->
+                            <div>
+                                <h2 class="text-gray-500">Calendrier ligue 1</h2>
+                                
+                                <!-- Ligne1 Contenu calendrier divisé en deux colones-->
+                                <div class="grid grid-cols-2 gap-7 mt-2.5">
+                                    
+                                    <!-- Colone de contenu divisé en deux -->
+                                    <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                        <!-- Zonne équipes -->
+                                        <div class="flex flex-col gap-3">
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                <p>Atletico Madrid</p>
+                                            </div>
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                <p>Atletico Madrid</p>
+                                            </div>
+                                        </div>
+                                        <!-- Zonne date -->
+                                        <div class="flex flex-col">
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <p>Dim. 21/10</p>
+                                            </div>
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <p>20:00</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <!-- Colone de contenu divisé en deux -->
+                                    <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                        <!-- Zonne équipes -->
+                                        <div class="flex flex-col gap-3">
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                <p>Atletico Madrid</p>
+                                            </div>
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                <p>Atletico Madrid</p>
+                                            </div>
+                                        </div>
+                                        <!-- Zonne date -->
+                                        <div class="flex flex-col">
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <p>Dim. 21/10</p>
+                                            </div>
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <p>20:00</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Ligne2 Contenu calendrier divisé en deux colones-->
+                                <div class="grid grid-cols-2 gap-7 mt-2.5 ">
+                                        
+                                        <!-- Colone de contenu divisé en deux -->
+                                        <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                            <!-- Zonne équipes -->
+                                            <div class="flex flex-col gap-3">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                            </div>
+                                            <!-- Zonne date -->
+                                            <div class="flex flex-col">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>Dim. 21/10</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>20:00</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <!-- Colone de contenu divisé en deux -->
+                                        <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                            <!-- Zonne équipes -->
+                                            <div class="flex flex-col gap-3">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                            </div>
+                                            <!-- Zonne date -->
+                                            <div class="flex flex-col">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>Dim. 21/10</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>20:00</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                </div>
+
+                                <!-- Ligne3 Contenu calendrier divisé en deux colones-->
+                                <div class="grid grid-cols-2 gap-7 mt-2.5 ">
+                                        
+                                        <!-- Colone de contenu divisé en deux -->
+                                        <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                            <!-- Zonne équipes -->
+                                            <div class="flex flex-col gap-3">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                            </div>
+                                            <!-- Zonne date -->
+                                            <div class="flex flex-col">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>Dim. 21/10</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>20:00</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <!-- Colone de contenu divisé en deux -->
+                                        <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                            <!-- Zonne équipes -->
+                                            <div class="flex flex-col gap-3">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                            </div>
+                                            <!-- Zonne date -->
+                                            <div class="flex flex-col">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>Dim. 21/10</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>20:00</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+
+                            <!-- Calendrier ligue 2 -->
+                            <div class="mt-10 ">
+                                <h2 class="text-gray-500">Calendrier ligue 2</h2>
+                                
+                                <!-- Ligne1 Contenu calendrier divisé en deux colones-->
+                                <div class="grid grid-cols-2 gap-7 mt-2.5">
+                                    
+                                    <!-- Colone de contenu divisé en deux -->
+                                    <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                        <!-- Zonne équipes -->
+                                        <div class="flex flex-col gap-3">
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                <p>Atletico Madrid</p>
+                                            </div>
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                <p>Atletico Madrid</p>
+                                            </div>
+                                        </div>
+                                        <!-- Zonne date -->
+                                        <div class="flex flex-col">
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <p>Dim. 21/10</p>
+                                            </div>
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <p>20:00</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <!-- Colone de contenu divisé en deux -->
+                                    <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                        <!-- Zonne équipes -->
+                                        <div class="flex flex-col gap-3">
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                <p>Atletico Madrid</p>
+                                            </div>
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                <p>Atletico Madrid</p>
+                                            </div>
+                                        </div>
+                                        <!-- Zonne date -->
+                                        <div class="flex flex-col">
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <p>Dim. 21/10</p>
+                                            </div>
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <p>20:00</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Ligne2 Contenu calendrier divisé en deux colones-->
+                                <div class="grid grid-cols-2 gap-7 mt-2.5 ">
+                                        
+                                        <!-- Colone de contenu divisé en deux -->
+                                        <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                            <!-- Zonne équipes -->
+                                            <div class="flex flex-col gap-3">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                            </div>
+                                            <!-- Zonne date -->
+                                            <div class="flex flex-col">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>Dim. 21/10</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>20:00</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <!-- Colone de contenu divisé en deux -->
+                                        <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                            <!-- Zonne équipes -->
+                                            <div class="flex flex-col gap-3">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                            </div>
+                                            <!-- Zonne date -->
+                                            <div class="flex flex-col">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>Dim. 21/10</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>20:00</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                </div>
+
+                                <!-- Ligne3 Contenu calendrier divisé en deux colones-->
+                                <div class="grid grid-cols-2 gap-7 mt-2.5 ">
+                                        
+                                        <!-- Colone de contenu divisé en deux -->
+                                        <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                            <!-- Zonne équipes -->
+                                            <div class="flex flex-col gap-3">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                            </div>
+                                            <!-- Zonne date -->
+                                            <div class="flex flex-col">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>Dim. 21/10</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>20:00</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <!-- Colone de contenu divisé en deux -->
+                                        <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                            <!-- Zonne équipes -->
+                                            <div class="flex flex-col gap-3">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                            </div>
+                                            <!-- Zonne date -->
+                                            <div class="flex flex-col">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>Dim. 21/10</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>20:00</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+
+                            <!-- Calendrier ligue 3 -->
+                            <div class="mt-10 ">
+                                <h2 class="text-gray-500">Calendrier ligue 3</h2>
+                                
+                                <!-- Ligne1 Contenu calendrier divisé en deux colones-->
+                                <div class="grid grid-cols-2 gap-7 mt-2.5">
+                                    
+                                    <!-- Colone de contenu divisé en deux -->
+                                    <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                        <!-- Zonne équipes -->
+                                        <div class="flex flex-col gap-3">
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                <p>Atletico Madrid</p>
+                                            </div>
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                <p>Atletico Madrid</p>
+                                            </div>
+                                        </div>
+                                        <!-- Zonne date -->
+                                        <div class="flex flex-col">
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <p>Dim. 21/10</p>
+                                            </div>
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <p>20:00</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <!-- Colone de contenu divisé en deux -->
+                                    <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                        <!-- Zonne équipes -->
+                                        <div class="flex flex-col gap-3">
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                <p>Atletico Madrid</p>
+                                            </div>
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                <p>Atletico Madrid</p>
+                                            </div>
+                                        </div>
+                                        <!-- Zonne date -->
+                                        <div class="flex flex-col">
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <p>Dim. 21/10</p>
+                                            </div>
+                                            <div class="col-span-5 text-sm flex items-center gap-2">
+                                                <p>20:00</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Ligne2 Contenu calendrier divisé en deux colones-->
+                                <div class="grid grid-cols-2 gap-7 mt-2.5 ">
+                                        
+                                        <!-- Colone de contenu divisé en deux -->
+                                        <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                            <!-- Zonne équipes -->
+                                            <div class="flex flex-col gap-3">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                            </div>
+                                            <!-- Zonne date -->
+                                            <div class="flex flex-col">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>Dim. 21/10</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>20:00</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <!-- Colone de contenu divisé en deux -->
+                                        <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                            <!-- Zonne équipes -->
+                                            <div class="flex flex-col gap-3">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                            </div>
+                                            <!-- Zonne date -->
+                                            <div class="flex flex-col">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>Dim. 21/10</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>20:00</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                </div>
+
+                                <!-- Ligne3 Contenu calendrier divisé en deux colones-->
+                                <div class="grid grid-cols-2 gap-7 mt-2.5 ">
+                                        
+                                        <!-- Colone de contenu divisé en deux -->
+                                        <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                            <!-- Zonne équipes -->
+                                            <div class="flex flex-col gap-3">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                            </div>
+                                            <!-- Zonne date -->
+                                            <div class="flex flex-col">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>Dim. 21/10</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>20:00</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <!-- Colone de contenu divisé en deux -->
+                                        <div class="grid grid-cols-2 gap-1 items-center rounded-md bg-gray-100 p-4">
+                                            <!-- Zonne équipes -->
+                                            <div class="flex flex-col gap-3">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <img src="src/assets/images/Atletico madrid.png" alt="actletico madrid" class="w-4">
+                                                    <p>Atletico Madrid</p>
+                                                </div>
+                                            </div>
+                                            <!-- Zonne date -->
+                                            <div class="flex flex-col">
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>Dim. 21/10</p>
+                                                </div>
+                                                <div class="col-span-5 text-sm flex items-center gap-2">
+                                                    <p>20:00</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Joueur -->
+                        <div class="mt-4 mb-4 gap-6 ">
+                            <h2 class="text-emerald-700 font-medium text-xl mb-4">Joueurs</h2>
+                            
+                            <!-- Ligne1 des joueurs -->
+                            <div class="grid grid-cols-3 items-center gap-4 mt-2.5 mb-5">
+                                <!-- Joueur 1 -->
+                                <div class="rounded-md p-2 bg-gray-300">
+                                    <img class="rounded-t-md h-56 w-full" src="src/assets/images/Ibara.jpg" alt="">
+                                    <div class="text-sm">
+                                        <h3 class="text-emerald-700 font-bold">Ibara Franchel</h3>
+                                        <p>
+                                            1.85 m
+                                        </p>
+                                        <p>
+                                            36 ans
+                                        </p>
+                                        <p class="font-bold">
+                                            AS Otôho d'Oyo
+                                        </p>
+                                    </div>
+                                </div>
+                                
+
+                                <!-- Joueur 2 -->
+                                <div class="rounded-md p-2 bg-gray-300">
+                                    <img class="rounded-t-md h-56 w-full" src="src/assets/images/Bifouma.jpg" alt="">
+                                    <div class="text-sm">
+                                        <h3 class="text-emerald-700 font-bold">Thievy Bifouma</h3>
+                                        <p>
+                                            1.80 m
+                                        </p>
+                                        <p>
+                                            33 ans
+                                        </p>
+                                        <p class="font-bold">
+                                            Persépolis FC
+                                        </p>
+                                    </div>
+                                </div>
+
+
+                                <!-- Joueur 3 -->
+                                <div class="rounded-md p-2 bg-gray-300">
+                                    <img class="rounded-t-md h-56 w-full " src="src/assets/images/Prince oniangue.jpg" alt="">
+                                    <div class="text-sm">
+                                        <h3 class="text-emerald-700 font-bold">Prince Oniangué</h3>
+                                        <p>
+                                            1.88 m
+                                        </p>
+                                        <p>
+                                            36 ans
+                                        </p>
+                                        <p class="font-bold">
+                                            Stade de Reims
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Ligne2 des joueurs -->
+                            <div class="grid grid-cols-3 items-center gap-4 mt-2.5 mb-5 ">
+                                <!-- Joueur 1 -->
+                                <div class="rounded-md p-2 bg-gray-300">
+                                    <img class="rounded-t-md h-56 w-full" src="src/assets/images/Ibara.jpg" alt="">
+                                    <div class="text-sm">
+                                        <h3 class="text-emerald-700 font-bold">Ibara Franchel</h3>
+                                        <p>
+                                            1.85 m
+                                        </p>
+                                        <p>
+                                            36 ans
+                                        </p>
+                                        <p class="font-bold">
+                                            AS Otôho d'Oyo
+                                        </p>
+                                    </div>
+                                </div>
+                                
+
+                                <!-- Joueur 2 -->
+                                <div class="rounded-md p-2 bg-gray-300">
+                                    <img class="rounded-t-md h-56 w-full" src="src/assets/images/Bifouma.jpg" alt="">
+                                    <div class="text-sm">
+                                        <h3 class="text-emerald-700 font-bold">Thievy Bifouma</h3>
+                                        <p>
+                                            1.80 m
+                                        </p>
+                                        <p>
+                                            33 ans
+                                        </p>
+                                        <p class="font-bold">
+                                            Persépolis FC
+                                        </p>
+                                    </div>
+                                </div>
+
+
+                                <!-- Joueur 3 -->
+                                <div class="rounded-md p-2 bg-gray-300">
+                                    <img class="rounded-t-md h-56 w-full " src="src/assets/images/Prince oniangue.jpg" alt="">
+                                    <div class="text-sm">
+                                        <h3 class="text-emerald-700 font-bold">Prince Oniangué</h3>
+                                        <p>
+                                            1.88 m
+                                        </p>
+                                        <p>
+                                            36 ans
+                                        </p>
+                                        <p class="font-bold">
+                                            Stade de Reims
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!-- Ligne3 des joueurs -->
+                            <div class="grid grid-cols-3 items-center gap-4 mt-2.5 mb-5 ">
+                                <!-- Joueur 1 -->
+                                <div class="rounded-md p-2 bg-gray-300">
+                                    <img class="rounded-t-md h-56 w-full" src="src/assets/images/Ibara.jpg" alt="">
+                                    <div class="text-sm">
+                                        <h3 class="text-emerald-700 font-bold">Ibara Franchel</h3>
+                                        <p>
+                                            1.85 m
+                                        </p>
+                                        <p>
+                                            36 ans
+                                        </p>
+                                        <p class="font-bold">
+                                            AS Otôho d'Oyo
+                                        </p>
+                                    </div>
+                                </div>
+                                
+
+                                <!-- Joueur 2 -->
+                                <div class="rounded-md p-2 bg-gray-300">
+                                    <img class="rounded-t-md h-56 w-full" src="src/assets/images/Bifouma.jpg" alt="">
+                                    <div class="text-sm">
+                                        <h3 class="text-emerald-700 font-bold">Thievy Bifouma</h3>
+                                        <p>
+                                            1.80 m
+                                        </p>
+                                        <p>
+                                            33 ans
+                                        </p>
+                                        <p class="font-bold">
+                                            Persépolis FC
+                                        </p>
+                                    </div>
+                                </div>
+
+
+                                <!-- Joueur 3 -->
+                                <div class="rounded-md p-2 bg-gray-300">
+                                    <img class="rounded-t-md h-56 w-full " src="src/assets/images/Prince oniangue.jpg" alt="">
+                                    <div class="text-sm">
+                                        <h3 class="text-emerald-700 font-bold">Prince Oniangué</h3>
+                                        <p>
+                                            1.88 m
+                                        </p>
+                                        <p>
+                                            36 ans
+                                        </p>
+                                        <p class="font-bold">
+                                            Stade de Reims
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> 
+
+                    </div>
+
+
+                    <!-- Zonne de contenu droite -->
+                    <div class="p-4 overflow-y-scroll">
+                        <h2 class="text-emerald-700 font-medium text-xl">Matchs en direct</h2>
+                        
+                        <!-- Matchs en direct - ligue 1 -->
+                        <div class="mt-5">
+                            <h3 class="text-gray-500">Ligue 1</h3>
+
+                            <!-- Match 1 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                    <p>Real madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">1 - 0</p>
+                                    <p class="text-center text-emerald-600  text-sm">45'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence.png" alt="Barcelone" class="w-4">
+                                    <p>FC Barcelone</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 2 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Valence.png" alt="Valence" class="w-4">
+                                    <p>Valence</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">6 - 2</p>
+                                    <p class="text-center text-emerald-600  text-sm">70'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 3 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                    <p>Real madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">2 - 5</p>
+                                    <p class="text-center text-emerald-600  text-sm">90+2'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Atletico madrid.png" alt="Atletico madrid" class="w-4">
+                                    <p>Atletico Madrid</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 4 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence.png" alt="Barcelona" class="w-4">
+                                    <p>FC Barcelone</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">7 - 1</p>
+                                    <p class="text-center text-emerald-600  text-sm">78'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 5 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Atletico madrid.png" alt="Atletico madrid" class="w-4">
+                                    <p>Atletico madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">3 - 1</p>
+                                    <p class="text-center text-emerald-600  text-sm">85'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Valence.png" alt="Valence" class="w-4">
+                                    <p>Valence</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 6 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">0 - 6</p>
+                                    <p class="text-center text-emerald-600  text-sm">45+3'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="real Madrid" class="w-4">
+                                    <p>Real Madrid</p>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+
+                         <!-- Matchs en direct - ligue 2 -->
+                        <div class="mt-5 bg-amber-100 p-2 rounded-md">
+                            <h3 class="text-gray-500">Ligue 2</h3>
+
+                            <!-- Match 1 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                    <p>Real madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">1 - 0</p>
+                                    <p class="text-center text-emerald-600  text-sm">45'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence.png" alt="Barcelone" class="w-4">
+                                    <p>FC Barcelone</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 2 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Valence.png" alt="Valence" class="w-4">
+                                    <p>Valence</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">6 - 2</p>
+                                    <p class="text-center text-emerald-600  text-sm">70'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 3 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                    <p>Real madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">2 - 5</p>
+                                    <p class="text-center text-emerald-600  text-sm">90+2'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Atletico madrid.png" alt="Atletico madrid" class="w-4">
+                                    <p>Atletico Madrid</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 4 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence.png" alt="Barcelona" class="w-4">
+                                    <p>FC Barcelone</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">7 - 1</p>
+                                    <p class="text-center text-emerald-600  text-sm">78'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 5 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Atletico madrid.png" alt="Atletico madrid" class="w-4">
+                                    <p>Atletico madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">3 - 1</p>
+                                    <p class="text-center text-emerald-600  text-sm">85'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Valence.png" alt="Valence" class="w-4">
+                                    <p>Valence</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 6 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">0 - 6</p>
+                                    <p class="text-center text-emerald-600  text-sm">45+3'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="real Madrid" class="w-4">
+                                    <p>Real Madrid</p>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+                        
+                         <!-- Matchs en direct - ligue 3 -->
+                        <div class="mt-5">
+                            <h3 class="text-gray-500">Ligue 3</h3>
+
+                            <!-- Match 1 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                    <p>Real madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">1 - 0</p>
+                                    <p class="text-center text-emerald-600  text-sm">45'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence.png" alt="Barcelone" class="w-4">
+                                    <p>FC Barcelone</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 2 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Valence.png" alt="Valence" class="w-4">
+                                    <p>Valence</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">6 - 2</p>
+                                    <p class="text-center text-emerald-600  text-sm">70'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 3 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                    <p>Real madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">2 - 5</p>
+                                    <p class="text-center text-emerald-600  text-sm">90+2'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Atletico madrid.png" alt="Atletico madrid" class="w-4">
+                                    <p>Atletico Madrid</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 4 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence.png" alt="Barcelona" class="w-4">
+                                    <p>FC Barcelone</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">7 - 1</p>
+                                    <p class="text-center text-emerald-600  text-sm">78'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 5 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Atletico madrid.png" alt="Atletico madrid" class="w-4">
+                                    <p>Atletico madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">3 - 1</p>
+                                    <p class="text-center text-emerald-600  text-sm">85'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Valence.png" alt="Valence" class="w-4">
+                                    <p>Valence</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 6 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">0 - 6</p>
+                                    <p class="text-center text-emerald-600  text-sm">45+3'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="real Madrid" class="w-4">
+                                    <p>Real Madrid</p>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+                         <!-- Matchs en direct - ligue des champions-->
+                        <div class="mt-5 bg-amber-100 p-2 rounded-md">
+                            <h3 class="text-gray-500">Ligue des champions</h3>
+
+                            <!-- Match 1 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                    <p>Real madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">1 - 0</p>
+                                    <p class="text-center text-emerald-600  text-sm">45'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence.png" alt="Barcelone" class="w-4">
+                                    <p>FC Barcelone</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 2 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Valence.png" alt="Valence" class="w-4">
+                                    <p>Valence</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">6 - 2</p>
+                                    <p class="text-center text-emerald-600  text-sm">70'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 3 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                    <p>Real madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">2 - 5</p>
+                                    <p class="text-center text-emerald-600  text-sm">90+2'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Atletico madrid.png" alt="Atletico madrid" class="w-4">
+                                    <p>Atletico Madrid</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 4 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence.png" alt="Barcelona" class="w-4">
+                                    <p>FC Barcelone</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">7 - 1</p>
+                                    <p class="text-center text-emerald-600  text-sm">78'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 5 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Atletico madrid.png" alt="Atletico madrid" class="w-4">
+                                    <p>Atletico madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">3 - 1</p>
+                                    <p class="text-center text-emerald-600  text-sm">85'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Valence.png" alt="Valence" class="w-4">
+                                    <p>Valence</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 6 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">0 - 6</p>
+                                    <p class="text-center text-emerald-600  text-sm">45+3'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="real Madrid" class="w-4">
+                                    <p>Real Madrid</p>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+                         <!-- Matchs en direct - Coupe du roi-->
+                        <div class="mt-5 ">
+                            <h3 class="text-gray-500">Coupe du roi</h3>
+
+                            <!-- Match 1 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                    <p>Real madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">1 - 0</p>
+                                    <p class="text-center text-emerald-600  text-sm">45'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence.png" alt="Barcelone" class="w-4">
+                                    <p>FC Barcelone</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 2 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Valence.png" alt="Valence" class="w-4">
+                                    <p>Valence</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">6 - 2</p>
+                                    <p class="text-center text-emerald-600  text-sm">70'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 3 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                    <p>Real madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">2 - 5</p>
+                                    <p class="text-center text-emerald-600  text-sm">90+2'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Atletico madrid.png" alt="Atletico madrid" class="w-4">
+                                    <p>Atletico Madrid</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 4 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence.png" alt="Barcelona" class="w-4">
+                                    <p>FC Barcelone</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">7 - 1</p>
+                                    <p class="text-center text-emerald-600  text-sm">78'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 5 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Atletico madrid.png" alt="Atletico madrid" class="w-4">
+                                    <p>Atletico madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">3 - 1</p>
+                                    <p class="text-center text-emerald-600  text-sm">85'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Valence.png" alt="Valence" class="w-4">
+                                    <p>Valence</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 6 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">0 - 6</p>
+                                    <p class="text-center text-emerald-600  text-sm">45+3'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="real Madrid" class="w-4">
+                                    <p>Real Madrid</p>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+                        <!-- Matchs en direct - ligue des champions-->
+                        <div class="mt-5 bg-amber-100 p-2 rounded-md">
+                            <h3 class="text-gray-500">Ligue des champions</h3>
+
+                            <!-- Match 1 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                    <p>Real madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">1 - 0</p>
+                                    <p class="text-center text-emerald-600  text-sm">45'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence.png" alt="Barcelone" class="w-4">
+                                    <p>FC Barcelone</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 2 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Valence.png" alt="Valence" class="w-4">
+                                    <p>Valence</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">6 - 2</p>
+                                    <p class="text-center text-emerald-600  text-sm">70'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 3 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="Real madrid" class="w-4">
+                                    <p>Real madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">2 - 5</p>
+                                    <p class="text-center text-emerald-600  text-sm">90+2'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Atletico madrid.png" alt="Atletico madrid" class="w-4">
+                                    <p>Atletico Madrid</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 4 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence.png" alt="Barcelona" class="w-4">
+                                    <p>FC Barcelone</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">7 - 1</p>
+                                    <p class="text-center text-emerald-600  text-sm">78'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 5 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Atletico madrid.png" alt="Atletico madrid" class="w-4">
+                                    <p>Atletico madrid</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">3 - 1</p>
+                                    <p class="text-center text-emerald-600  text-sm">85'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/Valence.png" alt="Valence" class="w-4">
+                                    <p>Valence</p>
+                                </div>
+                            </div>
+
+                            <!-- Match 6 -->
+                            <div class="grid grid-cols-5 gap-2.5 mt-2.5">
+                                <div class="col-span-2 text-sm flex items-center gap-2">
+                                    <img src="src/assets/images/Sant Andreu.png" alt="Sant Andreu" class="w-4">
+                                    <p>Sant Andreu</p>
+                                </div>
+                                <div>
+                                    <p class="text-center font-bold text-sm">0 - 6</p>
+                                    <p class="text-center text-emerald-600  text-sm">45+3'</p>
+                                </div>
+                                
+                                <div class="col-span-2 text-sm  flex items-center gap-2">
+                                    <img src="src/assets/images/real Madrid image.png" alt="real Madrid" class="w-4">
+                                    <p>Real Madrid</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
